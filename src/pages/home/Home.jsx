@@ -7,11 +7,12 @@ import { Form } from "react-router-dom";
 
 const Home = () => {
   return (
-    <div >
-        <Banner/>
-        <CustomForm/>
-        <Pole/>
-      
+    <div>
+      <Banner />
+      <div id="custom_form">
+        <CustomForm />
+      </div>
+      <Pole />
     </div>
   );
 };

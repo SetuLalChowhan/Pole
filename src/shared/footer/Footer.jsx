@@ -11,7 +11,7 @@ const Footer = () => {
        Find US On
         </div>
 
-        <div className=' flex items-center gap-[64px]'>
+        <div className=' flex items-center gap-[64px] px-4 xxs:flex-nowrap flex-wrap justify-center'>
           <span className=' bg-white p-6 rounded-[2px] flex justify-center items-center'><Twitter/></span>
           <span className=' bg-white p-6 rounded-[2px] flex justify-center items-center'><Tiktok/></span>
           <span className=' bg-white p-6 rounded-[2px] flex justify-center items-center'><Stream/></span>
@@ -21,7 +21,7 @@ const Footer = () => {
 
       </div>
 
-      <div className=' md:px-[140px] px-10 flex justify-between xxs:flex-nowrap flex-wrap xxs:text-start text-center items-center gap-6 py-5'>
+      <div className=' md:px-[140px] px-10 flex xxs:justify-between justify-between xxs:flex-nowrap flex-wrap xxs:text-start text-center items-center gap-6 py-5'>
         <p className='text-black  font-[800] text-base text-center'>©PYRO Studios 2025</p>
         <p className='text-black  font-[800] text-base text-center'>Pole Assassinz</p>
         <p className='text-black  font-[800] text-base text-center'>Privacy & Policy</p>
