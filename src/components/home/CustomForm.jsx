@@ -135,7 +135,8 @@ const CustomForm = () => {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="bg-white max-w-[1000px] mx-auto px-5 py-6 flex flex-col gap-5"
+      className="bg-white max-w-[1000px] mx-auto px-5 py-6 flex flex-col gap-5  "
+  
     >
       <div className="w-full grid grid-cols-2 gap-5">
         <CommonInputWrapper
@@ -257,7 +258,7 @@ const CustomForm = () => {
               onClick={() => setValue("over_21", true)}
               className={`px-6 py-2 border-[1px] border-[#CF4978] text-base font-[800] ${
                 watch("over_21") === true
-                  ? "bg-[#FF69B4] text-white"
+                  ? "bg-[#B50753] text-white"
                   : "text-[#FF69B4] bg-white"
               } text-center flex justify-center items-center uppercase`}
             >
@@ -268,7 +269,7 @@ const CustomForm = () => {
               onClick={() => setValue("over_21", false)}
               className={`px-6 py-2 border-[1px] border-[#CF4978] text-base font-[800] ${
                 watch("over_21") === false
-                  ? "bg-[#FF69B4] text-white"
+                  ? "bg-[#B50753] text-white"
                   : "text-[#FF69B4] bg-white"
               } text-center flex justify-center items-center uppercase`}
             >
